@@ -1,3 +1,8 @@
+// @value temperature "Temperature" centi_celsius
+// @case "54454d505f43454e54493d2d313235" -125
+// @case "00" null
+// @case "" null
+
 #include "DeviceSamples.h"
 #include "IpTemperature.h"
 
